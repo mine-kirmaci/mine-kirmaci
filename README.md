@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mine%20K%C4%B1rmac%C4%B1&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20DevOps%20Engineer%20%40%20RoofStacks&descAlignY=60&descSize=22" alt="Mine Kırmacı banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mine%20K%C4%B1rmac%C4%B1&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20DevOps%20Engineer&descAlignY=60&descSize=22" alt="Mine Kırmacı banner" />
 </p>
 
 <!-- Typing animation -->
