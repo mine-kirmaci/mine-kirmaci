@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Junior+DevOps+Engineer+%40+RoofStacks+%E2%98%81%EF%B8%8F;Kubernetes+%C2%B7+Helm+%C2%B7+Argo+CD+%E2%8E%88;Terraform+%C2%B7+GCP+%C2%B7+Azure+DevOps+%F0%9F%9B%A0%EF%B8%8F;CI%2FCD+%C2%B7+GitOps+%C2%B7+Observability+%F0%9F%93%88" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Junior+DevOps+Engineer+%E2%98%81%EF%B8%8F;Kubernetes+%C2%B7+Helm+%C2%B7+Argo+CD+%E2%8E%88;Terraform+%C2%B7+GCP+%C2%B7+Azure+DevOps+%F0%9F%9B%A0%EF%B8%8F;CI%2FCD+%C2%B7+GitOps+%C2%B7+Observability+%F0%9F%93%88" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 
 ```yaml
 name: Mine Kırmacı
-role: Junior DevOps Engineer @ RoofStacks
+role: Junior DevOps Engineer
 location: Türkiye 🇹🇷
 
 daily_work:
